@@ -20,7 +20,6 @@ en patiënt.
 
 - Bekijk de **repositories** hierboven om te zien waar we aan werken
 - Een vraag of idee? Open een **issue** of start een **discussion**
-- Wil je meewerken? Neem contact op met een van de leden
 
 ---
 
